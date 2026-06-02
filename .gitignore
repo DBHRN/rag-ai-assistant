@@ -1,0 +1,15 @@
+# Entornos y variables de entorno (CRÍTICO)
+.env
+env/
+venv/
+__pycache__/
+
+# Bases de datos vectoriales locales
+base_vectorial/
+
+# Archivos de compilación y despliegue
+package/
+deploy.zip
+
+# Archivos temporales del sistema
+.DS_Store
